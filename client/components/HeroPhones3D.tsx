@@ -1,10 +1,11 @@
+import { asset } from "@/lib/utils";
 import { Component, MutableRefObject, PointerEvent as ReactPointerEvent, ReactNode, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { Environment, Lightformer, useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import { Spring, clamp01, sceneStore } from "@/lib/motion";
 
-const MODEL = "/models/iphone.glb";
+const MODEL = asset("/models/iphone.glb");
 const H = 3.1;
 const SPIN_SPEED = 0.45;
 

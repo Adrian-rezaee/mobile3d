@@ -1,9 +1,10 @@
+import { asset } from "@/lib/utils";
 import { useEffect, useRef } from "react";
 
 /** where the top surface of the podium sits inside each artwork (fractions of the image) */
 export const PODIUM = {
-  desktop: { src: "/images/podium-desktop.webp", w: 2048, h: 768, x: 0.325, y: 0.732, width: 0.375 },
-  mobile: { src: "/images/podium-mobile.webp", w: 941, h: 1672, x: 0.497, y: 0.653, width: 0.678 },
+  desktop: { src: asset("/images/podium-desktop.webp"), w: 2048, h: 768, x: 0.325, y: 0.732, width: 0.375 },
+  mobile: { src: asset("/images/podium-mobile.webp"), w: 941, h: 1672, x: 0.497, y: 0.653, width: 0.678 },
 };
 
 /**

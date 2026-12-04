@@ -1,3 +1,4 @@
+import { asset } from "@/lib/utils";
 import { CSSProperties, Fragment, lazy, Suspense, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Preloader from "@/components/Preloader";
@@ -6,7 +7,7 @@ import { initScrollScenes } from "@/lib/motion";
 import { ArrowLeft, ChevronDown, Eye, Headphones, Menu, Search, ShieldCheck, Smartphone, Cpu, HardDrive, Camera, ScanFace, BatteryCharging, Layers, RefreshCw, CircleHelp, ShoppingBag, ShoppingBasket, UserRound, X } from "lucide-react";
 
 const products = [
-  { brand: "APPLE / ۰۱", name: "iPhone 16 Pro", detail: "۲۵۶ گیگابایت · تیتانیوم طبیعی", price: "۱۰۴٬۹۰۰٬۰۰۰", image: "/images/iphone.webp", model: "/models/iphone.glb", specs: [
+  { brand: "APPLE / ۰۱", name: "iPhone 16 Pro", detail: "۲۵۶ گیگابایت · تیتانیوم طبیعی", price: "۱۰۴٬۹۰۰٬۰۰۰", image: asset("/images/iphone.webp"), model: asset("/models/iphone.glb"), specs: [
       ["نمایشگر", "۶٫۳ اینچ Super Retina XDR (OLED) · ۱۲۰ هرتز ProMotion"],
       ["پردازنده", "Apple A18 Pro"],
       ["حافظه", "۲۵۶ گیگابایت · رم ۸ گیگابایت"],
@@ -16,7 +17,7 @@ const products = [
       ["بدنه", "تیتانیوم · مقاوم در برابر آب IP68"],
       ["سیستم‌عامل", "iOS 18"],
     ] },
-  { brand: "SAMSUNG / ۰۲", name: "Galaxy S25 Ultra", detail: "۲۵۶ گیگابایت · تیتانیوم خاکستری", price: "۹۱٬۵۰۰٬۰۰۰", image: "/images/samsung.webp", model: "/models/samsung-s25-ultra.glb", specs: [
+  { brand: "SAMSUNG / ۰۲", name: "Galaxy S25 Ultra", detail: "۲۵۶ گیگابایت · تیتانیوم خاکستری", price: "۹۱٬۵۰۰٬۰۰۰", image: asset("/images/samsung.webp"), model: asset("/models/samsung-s25-ultra.glb"), specs: [
       ["نمایشگر", "۶٫۹ اینچ Dynamic AMOLED 2X · QHD+ · ۱۲۰ هرتز"],
       ["پردازنده", "Snapdragon 8 Elite for Galaxy"],
       ["حافظه", "۲۵۶ گیگابایت · رم ۱۲ گیگابایت"],
@@ -26,7 +27,7 @@ const products = [
       ["بدنه", "قاب تیتانیوم · قلم S Pen · IP68"],
       ["سیستم‌عامل", "Android 15 · One UI 7"],
     ] },
-  { brand: "XIAOMI / ۰۳", name: "Xiaomi 17 Pro Max", detail: "۵۱۲ گیگابایت · سبز تیره", price: "۸۹٬۹۰۰٬۰۰۰", image: "/images/xiaomi.webp", model: "/models/xiaomi-17-pro-max.glb", specs: [
+  { brand: "XIAOMI / ۰۳", name: "Xiaomi 17 Pro Max", detail: "۵۱۲ گیگابایت · سبز تیره", price: "۸۹٬۹۰۰٬۰۰۰", image: asset("/images/xiaomi.webp"), model: asset("/models/xiaomi-17-pro-max.glb"), specs: [
       ["نمایشگر", "۶٫۹ اینچ LTPO OLED · 2K · ۱۲۰ هرتز + نمایشگر پشتی"],
       ["پردازنده", "Snapdragon 8 Elite Gen 5"],
       ["حافظه", "۵۱۲ گیگابایت · رم ۱۲ گیگابایت"],
@@ -391,7 +392,7 @@ export default function Index() {
         <div className="footer-giant" aria-hidden="true" data-reveal="giant" data-depth="giant">brand3DA</div>
         <a className="footer-credit" href="https://taksquad.com/" target="_blank" rel="noopener noreferrer">
           <span>ساخته شده توسط</span>
-          <img src="/images/tak-logo.webp" alt="TAK" width={480} height={127} loading="lazy" decoding="async" />
+          <img src={asset("/images/tak-logo.webp")} alt="TAK" width={480} height={127} loading="lazy" decoding="async" />
         </a>
       </footer>
       <a className="wa-fab" href="https://wa.me/989961760280" target="_blank" rel="noopener noreferrer" aria-label="مشاوره در واتساپ">

@@ -1,3 +1,4 @@
+import { asset } from "@/lib/utils";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useGLTF } from "@react-three/drei";
@@ -5,7 +6,7 @@ import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { PODIUM } from "@/components/PodiumBackdrop";
 
-const MODEL = "/models/airpods_pro.glb";
+const MODEL = asset("/models/airpods_pro.glb");
 const SIZE = 3.9;
 /** camera height; it looks straight ahead */
 const CAM_Y = 0.2;
